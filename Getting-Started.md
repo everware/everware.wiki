@@ -1,5 +1,3 @@
-# Getting Started
-
 There are three different kinds of `everware` users:
 
 1. I want to use code in a repository that is `everware`-ready
