@@ -17,4 +17,4 @@ The second ingredient you will need is access to a running `everware` instance. 
 
 * [Moscow Institute of Physics and Technology](https://mipt.ru/en/) hosts one here: [http://login.miptcloud.com:55009](http://login.miptcloud.com:55009) (used in this example)
 
-Open [http://login.miptcloud.com:55009](http://login.miptcloud.com:55009) in a new browser window. Paste the URL of the `git` repository you want to try out ([everware-dimuon-example](https://github.com/everware/everware-dimuon-example)) on the webpage and click "Launch". This should clone the repository, build it, and connect you to it after a few seconds. You are now ready to explore the code and what it does.
+Open [http://login.miptcloud.com:55009](http://login.miptcloud.com:55009) in a new browser window. Paste the URL of the `git` repository you want to try out ([everware-dimuon-example](https://github.com/everware/everware-dimuon-example)) on the webpage and click "Launch". This should clone the repository, build the environment, and connect you to it after a few seconds. You are now ready to explore the code and what it does.
