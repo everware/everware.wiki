@@ -1,0 +1,1 @@
+To host an `everware` instance follow the setup instructions in the `README.md`.
