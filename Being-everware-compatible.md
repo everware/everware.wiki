@@ -9,7 +9,17 @@ If you are an experienced `docker` user or have really specific needs you can al
 
 ## Using an existing docker image
 
-A lot of different `docker` containers already exist, so your chances are good that you do not have to create one from scratch for your repository. The [`everware-dimuon-example`](https://github.com/everware/everware-dimuon-example) repository uses a [`Dockerfile`](https://github.com/everware/everware-dimuon-example/blob/master/Dockerfile) which takes a base image (`anaderi/rep-jupyterhub`) and extends it by installing two additional python libraries. This is convenient as that docker image already contains a large number of libraries and all the `everware` specific setup steps. 
+A lot of different `docker` containers already exist, so your chances are good that you do not have to create one from scratch for your repository.
+
+The most basic `Dockerfile` to get your repository to work with `everware` is:
+
+```
+FROM everware/base
+```
+
+This is extremely barebones but brings with it all the infrastructure that is needed. Probably you want to extend your image with a few useful bits of software. Check out our [`everware/container-tools`](https://github.com/everware/basic-container) repository and the [`README.md`](https://github.com/everware/container-tools/blob/master/README.md) therein for ideas on how to do that.
+
+You can also use an image which has more software pre-installed. The [`everware-dimuon-example`](https://github.com/everware/everware-dimuon-example) repository uses a [`Dockerfile`](https://github.com/everware/everware-dimuon-example/blob/master/Dockerfile) which takes a base image (`anaderi/rep-jupyterhub`) and extends it by installing two additional python libraries. This is convenient as that docker image already contains a large number of libraries and all the `everware` specific setup steps. 
 
 Check out the `anaderi/jupyterhub` [`Dockerfile`](https://hub.docker.com/r/anaderi/rep-jupyterhub/~/dockerfile/) to see the long list of software installed by default.
 
