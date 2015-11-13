@@ -5,6 +5,11 @@ Be patient when you click launch. Depending on how complicated the docker image 
 If you created your own docker image, check out our [[advice for building docker containers|https://github.com/everware/everware/wiki/Being-everware-compatible]].
 
 
+## How can I ask a question or contact you?
+
+We have a [[chat room on gitter|https://gitter.im/everware/everware]] join us there with all your questions and comments.
+
+
 ## The control panel doesn't do anything
 
 When you click the "Control panel" button next to the "Logout" button it currently takes you to a page that let's you paste a github URL. Clicking launch there just takes me back to my original repository. We are working on fixing that in [[issue #27|https://github.com/everware/everware/issues/27]]
