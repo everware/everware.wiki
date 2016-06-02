@@ -4,7 +4,7 @@ You can think of [`docker`](https://www.docker.com/) images as extremely lightwe
 
 For most users the simplest way to make their repository `everware`-ready is to create a `Dockerfile` in their repositories top level directory which simply inherits `FROM` an existing `docker` image that works with `everware`. You can make small modifications to existing images to install extra libraries or pieces of software. If this is you, read about how to [use an existing docker image]().
 
-If you are an experienced `docker` user or have really specific needs you can also start from scratch. However this means you need to take care of making the image you create compatible with `everware`. If this is you, read about how to [start from scratch]().
+If you are an experienced `docker` user or have really specific needs you can also start from scratch. However this means you need to take care of making the image you create compatible with `everware`. If this is you, read about how to [start from scratch](https://github.com/everware/everware/wiki/Being-everware-compatible#building-your-own-image-from-scratch).
 
 
 ## Using an existing docker image
